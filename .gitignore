@@ -1,0 +1,14 @@
+# Unreal Engine
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+*.sln
+.vs/
+*.VC.db
+*.opensdf
+*.sdf
+*.suo
+*.log
+*.tmp
+*.pch
